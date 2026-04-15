@@ -1,0 +1,5 @@
+references/__pycache__/
+scripts/__pycache__/
+*.pyc
+.skill
+chunks.json
